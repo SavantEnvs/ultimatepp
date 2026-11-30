@@ -1,0 +1,10 @@
+project: savantenvs/ultimatepp
+target: fuzz_qtf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_qtf/testsuite
+
+cmds:
+  - cmd: /mayhem/out/bin/fuzz_qtf
+    libfuzzer: true
+    timeout: 10

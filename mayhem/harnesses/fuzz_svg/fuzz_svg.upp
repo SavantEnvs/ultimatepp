@@ -1,0 +1,9 @@
+uses
+	Core,
+	Painter;
+
+file
+	fuzz_svg.cpp;
+
+mainconfig
+	"" = "";

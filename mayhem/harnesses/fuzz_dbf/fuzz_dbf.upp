@@ -1,0 +1,9 @@
+uses
+	Core,
+	plugin/dbf;
+
+file
+	fuzz_dbf.cpp;
+
+mainconfig
+	"" = "";

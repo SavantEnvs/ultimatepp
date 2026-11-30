@@ -1,0 +1,8 @@
+uses
+	Core;
+
+file
+	fuzz_json.cpp;
+
+mainconfig
+	"" = "";

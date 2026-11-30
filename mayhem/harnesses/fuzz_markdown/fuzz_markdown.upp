@@ -1,0 +1,10 @@
+uses
+	Core,
+	plugin/md,
+	RichText;
+
+file
+	fuzz_markdown.cpp;
+
+mainconfig
+	"" = "";

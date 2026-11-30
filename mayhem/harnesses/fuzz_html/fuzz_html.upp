@@ -1,0 +1,9 @@
+uses
+	Core,
+	RichText;
+
+file
+	fuzz_html.cpp;
+
+mainconfig
+	"" = "";

@@ -1,0 +1,16 @@
+From: a@b.c
+Subject: =?utf-8?B?SGk=?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="XX"
+
+--XX
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+hello=3Dworld
+--XX
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+
+aGVsbG8=
+--XX--

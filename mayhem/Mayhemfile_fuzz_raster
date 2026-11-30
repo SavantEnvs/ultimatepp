@@ -1,0 +1,10 @@
+project: savantenvs/ultimatepp
+target: fuzz_raster
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_raster/testsuite
+
+cmds:
+  - cmd: /mayhem/out/bin/fuzz_raster
+    libfuzzer: true
+    timeout: 10

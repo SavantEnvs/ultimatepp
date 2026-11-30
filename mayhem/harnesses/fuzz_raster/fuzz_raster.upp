@@ -1,0 +1,16 @@
+uses
+	Core,
+	Draw,
+	plugin/bmp,
+	plugin/gif,
+	plugin/pcx,
+	plugin/ppm,
+	plugin/png,
+	plugin/jpg,
+	plugin/tif;
+
+file
+	fuzz_raster.cpp;
+
+mainconfig
+	"" = "";

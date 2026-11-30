@@ -1,0 +1,9 @@
+uses
+	Core,
+	Esc;
+
+file
+	fuzz_esc.cpp;
+
+mainconfig
+	"" = "";

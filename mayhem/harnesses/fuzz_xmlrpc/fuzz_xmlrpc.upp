@@ -1,0 +1,9 @@
+uses
+	Core,
+	Core/Rpc;
+
+file
+	fuzz_xmlrpc.cpp;
+
+mainconfig
+	"" = "";

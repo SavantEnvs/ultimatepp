@@ -1,0 +1,6 @@
+GET /p?a=1&b=%20x HTTP/1.1
+Host: example.com
+Cookie: a=1; b=2
+Content-Length: 5
+Set-Cookie: id=a3fWa; Expires=Wed, 21 Oct 2015 07:28:00 GMT; Path=/
+

@@ -1,0 +1,9 @@
+uses
+	Core,
+	RichText;
+
+file
+	fuzz_qtf.cpp;
+
+mainconfig
+	"" = "";

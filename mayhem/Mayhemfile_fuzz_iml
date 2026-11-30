@@ -1,0 +1,7 @@
+project: savantenvs/ultimatepp
+target: fuzz_iml
+
+cmds:
+  - cmd: /mayhem/out/bin/fuzz_iml
+    libfuzzer: true
+    timeout: 10

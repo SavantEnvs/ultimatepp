@@ -1,0 +1,2 @@
+fact(n) { if(n <= 1) return 1; return n * fact(n - 1); }
+main() { x = [1, 2, "s"]; m = {}; m.a = fact(5); for(i = 0; i < 3; i++) x[] = i; return to_string(m.a) + count(x); }

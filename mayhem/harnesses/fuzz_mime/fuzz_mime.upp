@@ -1,0 +1,9 @@
+uses
+	Core,
+	Core/POP3;
+
+file
+	fuzz_mime.cpp;
+
+mainconfig
+	"" = "";

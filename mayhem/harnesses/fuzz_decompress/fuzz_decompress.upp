@@ -1,0 +1,12 @@
+uses
+	Core,
+	plugin/lz4,
+	plugin/zstd,
+	plugin/lzma,
+	plugin/bz2;
+
+file
+	fuzz_decompress.cpp;
+
+mainconfig
+	"" = "";

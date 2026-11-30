@@ -1,0 +1,9 @@
+uses
+	Core,
+	Draw;
+
+file
+	fuzz_iml.cpp;
+
+mainconfig
+	"" = "";

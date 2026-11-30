@@ -1,0 +1,7 @@
+project: savantenvs/ultimatepp
+target: fuzz_painting
+
+cmds:
+  - cmd: /mayhem/out/bin/fuzz_painting
+    libfuzzer: true
+    timeout: 10
